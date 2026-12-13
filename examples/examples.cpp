@@ -10,7 +10,7 @@ int main ()
     {
 
         std::cout << "Target IP : " << infonet::get_ip() << std::endl;
-        std::cout << "Target MAC: " << infonet::get_mac() << std::endl;
+        std::cout << "Target MAC: " << infonet::get_target_mac() << std::endl;
         std::cout << "Target Vendor: " << infonet::get_vendor() << std::endl;
         std::cout << "Target active device count :" << infonet::get_active_device_count() << std::endl;
 
