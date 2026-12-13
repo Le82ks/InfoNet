@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌐 InfoNet
+#  InfoNet
 
 **A lightweight C++17 networking library for querying router and host details on Linux**  
 **مكتبة برمجية خفيفة وسريعة بلغة C++17 لاستعلام معلومات الشبكة والراوتر والأجهزة المتصلة على نظام لينكس**
