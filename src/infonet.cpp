@@ -63,7 +63,7 @@ return local_ip;
 }
 
 
-inline std::string get_mac() {
+inline std::string get_target_mac() {
       std::ifstream arp_file("/proc/net/arp");
       std::string line;
 
@@ -86,7 +86,7 @@ inline std::string get_mac() {
     return "Not-Found-In-Cache";
 }
 
-inline std::string get_mac() {
+inline std::string get_interface_mac() {
 
   std::string path = "/sys/class/net/" + global_interface + "/address";
   std::ifstream mac_file(path);
@@ -104,7 +104,7 @@ inline std::string get_mac() {
 //Network name
 
 inline std::string get_vendor () {
-  std::string mac = get_mac();
+  std::string mac = get_target_mac();
   if(mac.length() < 8) return "Unknown Vendor";
 
   std::string oui = "";
