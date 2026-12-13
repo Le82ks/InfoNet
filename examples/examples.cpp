@@ -4,6 +4,8 @@
 using namespace std;
 
 int main () 
+std::cout << "***************infonet********************" << std::endl;
+std::cout << " " << std::endl;
 {
     infonet::set_ip("192.168.1.1");
     infonet::set_interface("wlan0");
